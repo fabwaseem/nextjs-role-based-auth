@@ -5,7 +5,7 @@ A modern, full-stack authentication template built with Next.js 15, featuring ro
 ## Author
 
 **Waseem Anjum**  
-Website: [waseemanjum.com](https://waseemanjum.com)  
+Website: [fabwaseem.com](https://fabwaseem.com)  
 GitHub: [@fabwaseem](https://github.com/fabwaseem)
 
 ## Features
@@ -201,4 +201,4 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## Support
 
-If you find this template helpful, please give it a ⭐️ on GitHub! You can also [buy me a coffee](https://waseemanjum.com) to support my work.
+If you find this template helpful, please give it a ⭐️ on GitHub!
